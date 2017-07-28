@@ -23,6 +23,10 @@ Tools
   - [[SuperSu]]
 
 Notions
-- Download Mode
-- Recovery Mode
-- Unlocked Bootloader
+- [[Download Mode]]
+- [[Recovery Mode]]
+- [[Unlocked Bootloader]]
+
+Devices
+- [[HTC One M9]]
+- [[Samsung I9000]]
