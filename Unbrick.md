@@ -1,0 +1,1 @@
+The way you get out of [[Hard Brick]] or [[Soft Brick]]
