@@ -4,9 +4,4 @@ A mode that will allow to do some operations on your android: clear partitions, 
 
 The recovery mode runs software from a partition usually called: recovery. On some devices (i9000 for example) the [[Recovery partition]] is combined with the [[Kernel Partition]].
 
-# Recovery Mode Software
-- stock recovery
-- CWM - clockWorkMode
-  - standard
-  - [[philz touch]]
-- [[TWRP]]
+You can choose from various [[Recovery Software]].
