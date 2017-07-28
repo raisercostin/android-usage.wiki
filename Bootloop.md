@@ -1,0 +1,1 @@
+For those who don't, bootloop is after you have flashed a recovery or a custom ROM on your device, your device keeps rebooting into the recovery mode instead of the normal mode that it is supposed to boot into. It is one of the common problems Android users face on their devices
