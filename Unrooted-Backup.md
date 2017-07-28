@@ -1,8 +1,11 @@
 (!) This method doesn't work if application developer has explicitly disabled ability to backup his app by setting `android:allowBackup="false"` in the application manifest.
 
 # Backup
+## Adb Backup
 You can execute via adb:
   `adb backup -f FullBackup.ab -apk -all`
+## Helium Backup
+- https://www.reddit.com/r/FFBraveExvius/comments/500398/alternatives_to_titanium_backup_for_nonroot_users/
 
 # Backup file
 You can explore the `.ab` file with
