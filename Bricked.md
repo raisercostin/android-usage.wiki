@@ -1,3 +1,8 @@
+---
+Alternative names: Black Screen Of Death
+---
+
+When we say bricked, it means your device is not booting or got stucked at the booting screen.
 There are several types of this screen:
 - [[Hard Brick]] A complete black, no vibration. And the usual keys to go into [[Recovery Mode]] are not working.
 - [[Soft Brick]] Second like this Samsung Galaxy S  
