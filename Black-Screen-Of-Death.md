@@ -5,4 +5,3 @@ There are two types of this screen:
 
 # Solution
 - Use a [[USB Jig]]
-  - https://www.amazon.de/s/ref=nb_sb_noss?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&url=search-alias%3Daps&field-keywords=USB+Jig&rh=i%3Aaps%2Ck%3AUSB+Jig
