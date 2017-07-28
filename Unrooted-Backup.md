@@ -5,6 +5,7 @@
 You can execute via adb:
   `adb backup -f FullBackup.ab -apk -all`
 ## Helium Backup
+Looks like it falls back to Adb Backup
 - https://www.reddit.com/r/FFBraveExvius/comments/500398/alternatives_to_titanium_backup_for_nonroot_users/
 - https://play.google.com/store/apps/details?id=com.koushikdutta.backup&hl=en
 
