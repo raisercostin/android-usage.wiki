@@ -9,8 +9,8 @@
 Operations/Solutions
 - [[Root]]
 - [[Unbrick]]
-- Unlock
-  - [[Unlock Device]]
+- [[Unlock]]
+  - [[Unlock Network]]
   - [[Unlock Bootloader]]
 
 Tools
@@ -25,6 +25,7 @@ Tools
   - [[USB Jig]]
 - [[Super User Software]]
   - [[SuperSu]]
+
 Notions
 - [[Download Mode]]
 - [[Recovery Mode]]
