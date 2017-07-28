@@ -4,9 +4,21 @@
 - [[Brick]]
   - [[Hard Brick]]
   - [[Soft Brick]]
-- Operations/Solutions
-  - [[Root]]
-  - [[Unbrick]]
-- Tools
-  - [[Flash Firmware]]
 
+Operations/Solutions
+- [[Root]]
+- [[Unbrick]]
+
+Tools
+- [[Flash Firmware]]
+  - [[Flash Fire]]
+  - [[Odin]]
+- [[Recovery Software]]
+  - [[PhilZ Touch]]
+  - [[TWRP]]
+- Hardware
+  - [[USB Jig]]
+Notions
+- Download Mode
+- Recovery Mode
+- Unlocked Bootloader
