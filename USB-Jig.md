@@ -1,5 +1,5 @@
 The USB jig is a little device that will put a **Samsung Galaxy** phone in [[Recovery Mode]].
-This is how an USB Jig looks like 
+This is how an USB Jig looks like  
 ![](https://i.ebayimg.com/images/g/ER8AAOSwAYtWQbNU/s-l300.jpg)
 
 [More details including how to do one by yourself.](http://www.instructables.com/id/USB-JIG-to-give-life-to-your-Bricked-mobile/)
