@@ -1,0 +1,1 @@
+See https://forum.xda-developers.com/wiki/Bootloader#Locked.2Funlocked_bootloaders
