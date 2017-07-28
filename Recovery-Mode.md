@@ -6,6 +6,7 @@ The recovery mode runs software from a partition usually called: recovery. On so
 
 # Recovery Mode Software
 - stock recovery
-- philz touch
 - CWM - clockWorkMode
+  - standard
+  - philz touch - [github](https://github.com/PhilZ-cwm6/philz_touch_cwm6) - retired in october 2015
 - TWRP
