@@ -13,3 +13,4 @@ You can explore the `.ab` file with
 # Resources
 - http://www.titaniumtrack.com/kb/titanium-backup-kb/titanium-backup-howtos.html#backup-without-root
 - https://android.stackexchange.com/questions/28481/how-do-you-extract-an-apps-data-from-a-full-backup-made-through-adb-backup
+- https://nelenkov.blogspot.ro/2012/06/unpacking-android-backups.html
