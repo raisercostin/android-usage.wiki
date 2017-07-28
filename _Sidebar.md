@@ -2,6 +2,8 @@
 
 [[Patterns]]
 - [[Root Operations]]
+  - [[Backup]]
+    - [[Unrooted Backup]]
 
 [[Issues]]
 - [[Brick]]
