@@ -1,3 +1,4 @@
+SuperSU manages your Root Permissions.
 
 # Download
 - SuperSU on Google Play: https://play.google.com/store/apps/d...infire.supersu
