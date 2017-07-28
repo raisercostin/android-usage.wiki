@@ -24,3 +24,4 @@ It also voids the warranty and stops any DRM'ed video/music/app from playing/wor
 > Will I receive software updates automatically after I have unlocked the bootloader?
 
 - https://android.stackexchange.com/questions/44782/unlocked-device-vs-unlocked-bootloader
+- https://forum.xda-developers.com/wiki/Bootloader#Locked.2Funlocked_bootloaders
