@@ -4,6 +4,7 @@
 - [[Brick]]
   - [[Hard Brick]]
   - [[Soft Brick]]
+- [[Bootloop]]
 
 Operations/Solutions
 - [[Root]]
