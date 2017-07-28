@@ -14,6 +14,7 @@ Tools
 - [[Flash Firmware]]
   - [[Flash Fire]]
   - [[Odin]]
+  - [[Fastboot]]
 - [[Recovery Software]]
   - [[PhilZ Touch]]
   - [[TWRP]]
@@ -21,7 +22,6 @@ Tools
   - [[USB Jig]]
 - [[Super User Software]]
   - [[SuperSu]]
-
 Notions
 - [[Download Mode]]
 - [[Recovery Mode]]
