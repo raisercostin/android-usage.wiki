@@ -18,6 +18,8 @@ Tools
   - [[TWRP]]
 - Hardware
   - [[USB Jig]]
+- [[Super User Software]]
+  - [[SuperSu]]
 
 Notions
 - Download Mode
