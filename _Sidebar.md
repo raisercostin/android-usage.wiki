@@ -7,7 +7,7 @@
 - [[Bootloop]]
 
 Operations/Solutions
-- [[Root]]
+- [[Rooting]]/Jailbreaking
 - [[Unbrick]]
 - [[Unlock]]
   - [[Network Unlock]]
