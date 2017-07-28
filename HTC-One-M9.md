@@ -1,2 +1,3 @@
-- To [[Root]] description at https://forum.xda-developers.com/one-m9/general/guide-root-install-twrp-htc-one-m9-t3061133
-- To [[TWRP]] description at https://forum.xda-developers.com/one-m9/orig-development/recovery-twrp-touch-recovery-t3066720
+Operations
+- [[Root]] description at https://forum.xda-developers.com/one-m9/general/guide-root-install-twrp-htc-one-m9-t3061133
+- [[TWRP]] description at https://forum.xda-developers.com/one-m9/orig-development/recovery-twrp-touch-recovery-t3066720
