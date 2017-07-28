@@ -4,5 +4,5 @@ Operations
   - https://www.youtube.com/watch?v=0R6iZ3GtVnQ
 - [[TWRP]]
   - https://forum.xda-developers.com/one-m9/orig-development/recovery-twrp-touch-recovery-t3066720
-- [[Unlock]]
+- [[Bootloader Unlock]]
   - https://www.htcdev.com/bootloader/unlock-instructions
