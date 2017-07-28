@@ -10,8 +10,8 @@ Operations/Solutions
 - [[Root]]
 - [[Unbrick]]
 - [[Unlock]]
-  - [[Unlock Network]]
-  - [[Unlock Bootloader]]
+  - [[Network Unlock]]
+  - [[Bootloader Unlock]]
 
 Tools
 - [[Flash Firmware]]
