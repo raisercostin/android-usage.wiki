@@ -1,6 +1,10 @@
+(!) This method doesn't work if application developer has explicitly disabled ability to backup his app by setting `android:allowBackup="false"` in the application manifest.
+
+# Backup
 You can execute via adb:
   `adb backup -f FullBackup.ab -apk -all`
 
+# Backup file
 You can explore the `.ab` file with
 - [Droid Explorer](https://github.com/camalot/droidexplorer) - old [Droid Explorer-0.9.0.4](http://de.codeplex.com/downloads/get/1487567)
 - One liner  
