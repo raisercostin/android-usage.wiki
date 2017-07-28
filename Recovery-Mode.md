@@ -9,4 +9,4 @@ The recovery mode runs software from a partition usually called: recovery. On so
 - CWM - clockWorkMode
   - standard
   - [[philz touch]]
-- TWRP
+- [[TWRP]]
