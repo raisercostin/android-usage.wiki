@@ -1,4 +1,4 @@
-Type: [[Firmware Flahser]]
+Type: [[Flash Firmware]]
 
 Last Version: 2017.04.03 - v0.57
 
