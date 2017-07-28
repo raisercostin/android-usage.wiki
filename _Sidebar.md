@@ -23,7 +23,7 @@ Tools
   - [[TWRP]]
 - Hardware
   - [[USB Jig]]
-- [[Super User Software]]
+- [[Su Manager]]
   - [[SuperSu]]
 
 Notions
