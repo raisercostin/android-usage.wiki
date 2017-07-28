@@ -29,7 +29,7 @@ Tools
 Notions
 - [[Download Mode]]
 - [[Recovery Mode]]
-- [[Bootloader Unlocked]]
+- [[Bootloader Unlock]]
 
 Devices
 - [[HTC One M9]]
