@@ -10,6 +10,7 @@
   - [[Hard Brick]]
   - [[Soft Brick]]
 - [[Bootloop]]
+- [[Unreadable External SD Card]]
 
 Operations/Solutions
 - [[Rooting]]/Jailbreaking
