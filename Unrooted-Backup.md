@@ -9,12 +9,12 @@ Looks like it falls back to Adb Backup
 - https://www.reddit.com/r/FFBraveExvius/comments/500398/alternatives_to_titanium_backup_for_nonroot_users/
 - https://play.google.com/store/apps/details?id=com.koushikdutta.backup&hl=en
 
-# Backup file
+# Explore backup .ab or .abex file
 You can explore the `.ab` file with
 - [Droid Explorer](https://github.com/camalot/droidexplorer) - old [Droid Explorer-0.9.0.4](http://de.codeplex.com/downloads/get/1487567)
 - One liner  
   `( printf "\x1f\x8b\x08\x00\x00\x00\x00\x00" ; tail -c +25 FullBackup.ab ) |  tar xfvz -`
-
+- https://github.com/nelenkov/android-backup-extractor
 # Resources
 - http://www.titaniumtrack.com/kb/titanium-backup-kb/titanium-backup-howtos.html#backup-without-root
 - https://android.stackexchange.com/questions/28481/how-do-you-extract-an-apps-data-from-a-full-backup-made-through-adb-backup
