@@ -19,10 +19,24 @@
   ```
 
 # Explanation
+If you run 
+```
+adb shell
+mount -v|grep media_rw
+```
+
+```
+/mnt/media_rw/3662-3433 type texfat
+```
+This means the filesystem is [texfat](https://en.wikipedia.org/wiki/Transaction-Safe_FAT_File_System).
+Couldn't find a `texfat` reader in windows 10.
 
 # Solution
+Sol1. Move with totalcmd
 - I moved the files with totalcmd to internal storage to transfer later.
 - I will reformat the card
+Sol2. Backup SD with adb via USB
+- https://androidforums.com/threads/how-to-make-a-full-sd-card-backup-via-usb.567529/
 
 # References
 - ![](https://i.stack.imgur.com/PIBwo.png)
