@@ -1,6 +1,17 @@
 (!) This method doesn't work if application developer has explicitly disabled ability to backup his app by setting `android:allowBackup="false"` in the application manifest.
 
 # Backup
+## Adb Pull
+You can execute via adb:
+  ```
+  adb shell
+  # find the src folder
+  ls -al /
+  #ls -l / # in galaxy S
+  # extract with pull
+  adb pull <pathInDevice> <destination>
+  ```
+
 ## Adb Backup
 You can execute via adb:
   `adb backup -f FullBackup.ab -apk -all`
