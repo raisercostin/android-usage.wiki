@@ -28,7 +28,7 @@ mount -v|grep media_rw
 ```
 /mnt/media_rw/3662-3433 type texfat
 ```
-This means the filesystem is [texfat](https://en.wikipedia.org/wiki/Transaction-Safe_FAT_File_System).
+This means the filesystem is [texfat on wiki](https://en.wikipedia.org/wiki/Transaction-Safe_FAT_File_System), [texfat description](http://comps260f1314.blogspot.ro/). 
 Couldn't find a `texfat` reader in windows 10.
 
 # Solution
