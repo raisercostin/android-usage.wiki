@@ -22,9 +22,9 @@ Operations/Solutions
 - [[Flashing]]
 
 Tools
-- [[Rooting Apps]]
-  - [[Kingroot for PC]] & [[Kingroot]]
-  - [[KingoRoot for PC]] & [[KingoRoot]] 
+- [[Rooting Software|Rooting]]
+  - [[Kingroot]]
+  - [[KingoRoot]]
 - [[Flash Firmware]]
   - [[Flash Fire]]
   - [[Odin]]
@@ -36,6 +36,10 @@ Tools
   - [[USB Jig]]
 - [[Su Manager]]
   - [[SuperSu]]
+- [[Info Apps]]
+  - [[CPU-Z App]]
+- [[File Manager Apps]]
+  - [[X-plorer App]]
 
 Notions
 - [[Download Mode]]
