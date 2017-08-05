@@ -22,6 +22,9 @@ Operations/Solutions
 - [[Flashing]]
 
 Tools
+- [[Rooting Apps]]
+  - [[Kingroot for PC]] & [[Kingroot]]
+  - [[KingoRoot for PC]] & [[KingoRoot]] 
 - [[Flash Firmware]]
   - [[Flash Fire]]
   - [[Odin]]
