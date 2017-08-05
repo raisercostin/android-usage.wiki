@@ -4,7 +4,7 @@
 - [[Root Operations]]
   - [[Backup]]
     - [[Unrooted Backup]]
-
+- [[Super User]]
 [[Issues]]
 - [[Brick]]
   - [[Hard Brick]]
@@ -18,7 +18,6 @@ Operations/Solutions
 - [[Unlock]]
   - [[Network Unlock]]
   - [[Bootloader Unlock]]
-- [[SuManager]]
 
 Tools
 - [[Flash Firmware]]
