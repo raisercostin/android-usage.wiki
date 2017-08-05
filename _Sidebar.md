@@ -40,4 +40,5 @@ Notions
 
 Devices
 - [[HTC One M9]]
-- [[Samsung I9000]]
+- [[Samsung - Galaxy S - I9000|GT-I9000]]
+- [[Samsung - Galaxy S4 - GT-I9505|GT-I9505]]
