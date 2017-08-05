@@ -4,6 +4,7 @@
 - [[Root Operations]]
   - [[Backup]]
     - [[Unrooted Backup]]
+    - [[Rooted Backup]]
 - [[Super User]]
 
 [[Issues]]
