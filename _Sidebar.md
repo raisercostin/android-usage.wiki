@@ -18,6 +18,7 @@ Operations/Solutions
 - [[Unlock]]
   - [[Network Unlock]]
   - [[Bootloader Unlock]]
+- [[SuManager]]
 
 Tools
 - [[Flash Firmware]]
