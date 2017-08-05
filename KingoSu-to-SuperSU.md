@@ -1,6 +1,8 @@
 You can switch to [[SuperSU]] manually (worked for [[GT-I9505]] with [[Android-5.0.1|Android-5.0.x]]):
 1. Install [[SuperSU]].
-2. Uninstall [[KingoSu]].
+2. Uninstall [[KingoSu]]
+  - via normal uninstall procedure
+  - via [[Titanium Backup]] > 
 3. Run [[SuperSU]], select normal, select remove KNOX ap.
 4. Run [[RootChecker]] to check root rights.
 
