@@ -38,6 +38,15 @@ Notions
 - [[Recovery Mode]]
 - [[Bootloader Unlock]]
 
+OS
+- [[Android OS]]
+- [[Stock Android OS]]
+- [[Nexus Android OS]]
+- [[Custom Android OS]]
+  - [[Resurrection Remix OS]]
+- [[Cyanogen OS]]
+- [[Lineage OS]]
+
 Devices
 - [[HTC One M9]]
 - [[Samsung - Galaxy S - I9000|GT-I9000]]
