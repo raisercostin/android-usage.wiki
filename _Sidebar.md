@@ -59,4 +59,5 @@ OS
 Devices
 - [[HTC One M9]]
 - [[Samsung - Galaxy S - I9000|GT-I9000]]
+- [[Samsung - Galaxy S3 - GT-I9300|GT-I9300]]
 - [[Samsung - Galaxy S4 - GT-I9505|GT-I9505]]
