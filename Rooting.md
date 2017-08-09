@@ -1,10 +1,8 @@
 Alternative name: Jailbreaking
 
-You can use [[KingoRoot]] or [[KingRoot]]
-
-### Procedure
+# Procedure
 1. With a new android phone
-2. Choose your app [[KingoRoot]] and [[KingRoot]]. Both have a windows version and an android apk version.
+2. Choose your app between [[KingoRoot]] and [[KingRoot]]. Both have a windows version and an android apk version.
 3. You can try first the android version: download it on your phone or copy it to an sdcard that you will plug in the phone.
 3.1 [optional] Download and install the windows one.
 4. Configure your phone to allow running **unknown and untrusted** apps. Settings:
@@ -15,6 +13,7 @@ You can use [[KingoRoot]] or [[KingRoot]]
 5. Add WiFi ([[KingRoot]] require network connectivity)
 5. Run kingroot or kingoroot app on your phone or windows.
 6. Rooted!!!!
+7. Change the [[Su Manager]] to [[SuperSu]]. KingoRoot has [[SuperUser]].
 
 ### Notes 
 - Simplest apps both as an apk or windows app.
@@ -32,12 +31,12 @@ You can use [[KingoRoot]] or [[KingRoot]]
   - Samsung Galaxy Young - [GT-S6310 Android 4.1.2](http://www.gsmarena.com/samsung_galaxy_young_s6310-5280.php)
 - For my i9000 rooting worked with kingoroot only. After that `adb shell` then `su` worked perfectly.
 
-### KingoRoot
+## KingoRoot
 - It works with [[Super Su]]
 - When an app needs root permisions `KingoRoot Super User` app will automatically detect and display a prompt.
 - Kingo Link can be removed. (https://android.stackexchange.com/questions/155956/after-rooting-with-kingo-root-do-i-need-to-leave-kingo-link-on-the-device)
 
-### KingRoot
+## KingRoot
 - it works with [[SuperSu]] via [[Super Su Me]]?
 
 # References
