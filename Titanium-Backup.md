@@ -1,0 +1,1 @@
+Can be installed from [[Marketplaces]] without defining a [[playstore]] account.
