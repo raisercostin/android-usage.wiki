@@ -37,10 +37,14 @@ Tools
   - [[USB Jig]]
 - [[Su Manager]]
   - [[SuperSu]]
+- Backup
+  - [[Titanium Backup]]
+  - [[adb]]
 - [[Info Apps]]
   - [[CPU-Z App]]
 - [[File Manager Apps]]
   - [[X-plorer App]]
+  - [[totalcmd]]
 
 Notions
 - [[Download Mode]]
