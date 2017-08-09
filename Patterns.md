@@ -7,18 +7,6 @@ A user might want to
 
 # Patterns
 See [[Backup]]
-## Backup Current Device
-- [[RootAndroidDevice|Android User Patterns#root android device]]
-- Install Titanium Backup Tool (needs root).
-- Configure it with:
-  - backup external SD Data as well (some apps save their data there) - Preferences > Backup app external data > Enabled (Always).
-- Backup to SDCard(internal,external)/Dropbox/GoogleDrive all your phone with Titanium Backup Tool (see http://www.titaniumtrack.com/kb/titanium-backup-kb/titanium-backup-user-guide.html)
-  - applications (apks: user and system apps)
-  - app data
-    - internal (usually not available if the devices is not rooted)
-    - external
-      - internal sd card (emulated)
-      - external sd card (might be encrypted)
 
 ## Root Android Device
 1. Decide [[KingoRoot]] or [[KingRoot]]
