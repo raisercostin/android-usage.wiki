@@ -23,7 +23,7 @@ Backing up means to backup several things:
 
 
 ## Backup Current Device
-- [[root]]
+- [[root|rooting]]
 - Install [[Titanium Backup]] (needs root).
 - Configure it with:
   - backup external SD Data as well (some apps save their data there) - Preferences > Backup app external data > Enabled (Always).
