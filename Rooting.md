@@ -1,9 +1,11 @@
 Alternative name: Jailbreaking
+
 You can use [[KingoRoot]] or [[KingRoot]]
 
 ### Procedure
 1. With a new phone (samsung gio in my case)
-2. [Download](http://kingroot.net/) and/or Copy from sdcard the kingroot.apk.
+2. Both [[KingoRoot]] and [[KingRoot]] have a windows version and an apk version.
+3. Download and install the windows one and/or the android one.
 3. Settings:
    - Unknown sources: checked. Allow installation of non-Market applications.
    - USB debugging: checked. Debug mode when USB is connected (if root from external OS: windows/osx/linux).
