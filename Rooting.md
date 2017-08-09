@@ -3,14 +3,15 @@ Alternative name: Jailbreaking
 You can use [[KingoRoot]] or [[KingRoot]]
 
 ### Procedure
-1. With a new phone (samsung gio in my case)
-2. Both [[KingoRoot]] and [[KingRoot]] have a windows version and an apk version.
-3. Download and install the windows one and/or the android one.
-3. Settings:
+1. With a new android phone
+2. Choose your app [[KingoRoot]] and [[KingRoot]]. Both have a windows version and an android apk version.
+3. You can try first the android version: download it on your phone or copy it to an sdcard that you will plug in the phone.
+3.1 [optional] Download and install the windows one.
+4. Configure your phone to allow running **unknown and untrusted** apps. Settings:
    - Unknown sources: checked. Allow installation of non-Market applications.
    - USB debugging: checked. Debug mode when USB is connected (if root from external OS: windows/osx/linux).
-4. Add WiFi (kingroot require network connectivity)
-5. Run kingroot app.
+5. Add WiFi ([[KingRoot]] require network connectivity)
+5. Run kingroot or kingoroot app on your phone or windows.
 6. Rooted!!!!
 
 ### Notes 
@@ -28,12 +29,14 @@ You can use [[KingoRoot]] or [[KingRoot]]
   - Samsung Galaxy Gio - [GT-S5660 - Android 2.3.3](http://www.gsmarena.com/samsung_galaxy_gio_s5660-3741.php)
   - Samsung Galaxy Young - [GT-S6310 Android 4.1.2](http://www.gsmarena.com/samsung_galaxy_young_s6310-5280.php)
 - For my i9000 rooting worked with kingoroot only. After that `adb shell` then `su` worked perfectly.
+
 ### KingoRoot
-- It works with super Su
+- It works with [[Super Su]]
 - When an app needs root permisions `KingoRoot Super User` app will automatically detect and display a prompt.
 - Kingo Link can be removed. (https://android.stackexchange.com/questions/155956/after-rooting-with-kingo-root-do-i-need-to-leave-kingo-link-on-the-device)
+
 ### KingRoot
-- it works with SuperSu Me?
+- it works with [[SuperSu]] via [[Super Su Me]]?
 
 # References
 - https://android.stackexchange.com/questions/1184/how-do-i-root-my-android-device
