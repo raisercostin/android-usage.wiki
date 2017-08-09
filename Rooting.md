@@ -1,7 +1,5 @@
 Alternative name: Jailbreaking
-
-# KingoRoot
-Can switch to transparently use [[Odin]] if you allow it when asked at the end of a failed rooting.
+You can use [[KingoRoot]] or [[KingRoot]]
 
 # References
 - https://android.stackexchange.com/questions/1184/how-do-i-root-my-android-device
