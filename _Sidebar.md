@@ -62,6 +62,9 @@ OS
 - [[Cyanogen OS]]
 - [[Lineage OS]]
 
+Resources
+- [[Marketplaces]]
+
 Devices
 - [[HTC One M9]]
 - [[Samsung - Galaxy S - I9000|GT-I9000]]
