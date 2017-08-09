@@ -46,6 +46,7 @@ Notions
 - [[Download Mode]]
 - [[Recovery Mode]]
 - [[Bootloader Unlock]]
+- [[Storage]]
 
 OS
 - [[Android OS]]
