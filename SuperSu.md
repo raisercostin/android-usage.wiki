@@ -5,6 +5,7 @@ SuperSU manages your Root Permissions.
 - SuperSU Pro on Google Play: https://play.google.com/store/apps/d...re.supersu.pro
 - TWRP / FlashFire installable ZIP : https://s3-us-west-2.amazonaws.com/s...1705271822.zip
 - http://www.supersu.com/download
+  - to download directly go to `Download>APK history>SuperSU v2.79`
 
 # Contact us
 - SuperSU Official Website: www.supersu.com
