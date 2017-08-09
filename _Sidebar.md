@@ -37,6 +37,7 @@ Tools
   - [[USB Jig]]
 - [[Su Manager]]
   - [[SuperSu]]
+  - [[KingoSuperUser]]
 - Backup
   - [[Titanium Backup]]
   - [[adb]]
