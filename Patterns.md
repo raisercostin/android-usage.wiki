@@ -1,4 +1,12 @@
+These are the User Patterns.
+
+A user might want to
+- [[Root phone]]
+- [[Backup]]
+- [[Reboot]]
+
 # Patterns
+See [[Backup]]
 ## Backup Current Device
 - [[RootAndroidDevice|Android User Patterns#root android device]]
 - Install Titanium Backup Tool (needs root).
@@ -13,6 +21,8 @@
       - external sd card (might be encrypted)
 
 ## Root Android Device
+1. Decide [[KingoRoot]] or [[KingRoot]]
+
 ### Procedure
 1. With a new phone (samsung gio in my case)
 2. [Download](http://kingroot.net/) and/or Copy from sdcard the kingroot.apk.
