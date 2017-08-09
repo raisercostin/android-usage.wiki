@@ -8,8 +8,10 @@ You can use [[KingoRoot]] or [[KingRoot]]
 3. You can try first the android version: download it on your phone or copy it to an sdcard that you will plug in the phone.
 3.1 [optional] Download and install the windows one.
 4. Configure your phone to allow running **unknown and untrusted** apps. Settings:
-   - Unknown sources: checked. Allow installation of non-Market applications.
-   - USB debugging: checked. Debug mode when USB is connected (if root from external OS: windows/osx/linux).
+   - Enable Unknown Sources: `Settings>` - Allow installation of non-Market applications.
+   - Enable Developer Options (if not Developer Options)
+     - Android-4.3: `Settings>About device>Build number (Press 3-10 times)
+   - Enable USB debugging: `Settings>Developer Options>USB debugging` - Debug mode when USB is connected (if root from external OS: windows/osx/linux).
 5. Add WiFi ([[KingRoot]] require network connectivity)
 5. Run kingroot or kingoroot app on your phone or windows.
 6. Rooted!!!!
