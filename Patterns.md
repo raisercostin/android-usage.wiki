@@ -1,17 +1,10 @@
 These are the User Patterns.
 
 A user might want to
-- [[Rooting]]
+- [[Root|rooting]]
 - [[Backup]]
 - [[Reboot]]
-
-
-## Super User Manager
-After you [[root|Android User Patterns#root android device]] you might want to replace the default super user manager that grants root rights to different applications.
-The options are:
-- for KingRoot
-  - Super Su Me Pro - on playstore - https://play.google.com/store/apps/details?id=darkslide.com.supersumepro
-  - Super Su Me - on apk4fun - https://www.apk4fun.com/apk/56552/
+- Install a [[Super User Manager]]
 
 ## Restore on Current Device
 - You can restore from SDCard/Dropbox/GoogleDrive (see https://youtu.be/oZEa10WtFng?t=10m31s)
