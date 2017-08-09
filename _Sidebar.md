@@ -24,7 +24,7 @@ Operations/Solutions
 
 Tools
 - [[Rooting Software|Rooting]]
-  - [[Kingroot]]
+  - [[KingRoot]]
   - [[KingoRoot]]
 - [[Flash Firmware]]
   - [[Flash Fire]]
