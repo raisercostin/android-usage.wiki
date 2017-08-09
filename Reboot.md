@@ -1,0 +1,1 @@
+- [[unrooted]] : [[adb reboot|adb]]
