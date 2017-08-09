@@ -4,7 +4,7 @@ A user might want to
 - [[Root|rooting]]
 - [[Backup]]
 - [[Reboot]]
-- Install a [[Super User Manager]]
+- Install a [[Su Manager]]
 
 ## Restore on Current Device
 - You can restore from SDCard/Dropbox/GoogleDrive (see https://youtu.be/oZEa10WtFng?t=10m31s)
