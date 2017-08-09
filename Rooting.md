@@ -32,8 +32,8 @@ Alternative name: Jailbreaking
 - For my i9000 rooting worked with kingoroot only. After that `adb shell` then `su` worked perfectly.
 
 ## KingoRoot
-- It works with [[Super Su]]
-- When an app needs root permisions `KingoRoot Super User` app will automatically detect and display a prompt.
+- Installs as a [[Root Manager]]: [[KingoSuperUser]]
+- When an app needs root permisions `Kingo Super User` app will automatically detect and display a prompt.
 - Kingo Link can be removed. (https://android.stackexchange.com/questions/155956/after-rooting-with-kingo-root-do-i-need-to-leave-kingo-link-on-the-device)
 
 ## KingRoot
