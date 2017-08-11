@@ -16,8 +16,9 @@ You can execute via adb:
 You can execute via adb:
   `adb backup -f FullBackup.ab -apk -all`
 ## Helium Backup
+- https://github.com/koush/support-wiki/wiki/Android-ADB-Drivers
 - https://github.com/koush/support-wiki/wiki/Helium-Desktop-Installer-and-Android-App
-Looks like it falls back to Adb Backup
+Looks like it falls back to Adb Backup but might store more data
 - https://www.reddit.com/r/FFBraveExvius/comments/500398/alternatives_to_titanium_backup_for_nonroot_users/
 - https://play.google.com/store/apps/details?id=com.koushikdutta.backup&hl=en
 
