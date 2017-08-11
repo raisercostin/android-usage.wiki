@@ -1,19 +1,5 @@
 [[Home]]
 
-[[Patterns]]
-- [[Root Operations]]
-  - [[Backup]]
-    - [[Unrooted Backup]]
-    - [[Rooted Backup]]
-- [[Super User]]
-
-[[Issues]]
-- [[Brick]]
-  - [[Hard Brick]]
-  - [[Soft Brick]]
-- [[Bootloop]]
-- [[Unreadable External SD Card]]
-
 Operations/Solutions
 - [[Rooting]]/Jailbreaking
 - [[Unbrick]]
@@ -70,3 +56,18 @@ Devices
 - [[Samsung - Galaxy S - I9000|GT-I9000]]
 - [[Samsung - Galaxy S3 - GT-I9300|GT-I9300]]
 - [[Samsung - Galaxy S4 - GT-I9505|GT-I9505]]
+
+[[Issues]]
+- [[Brick]]
+  - [[Hard Brick]]
+  - [[Soft Brick]]
+- [[Bootloop]]
+- [[Unreadable External SD Card]]
+
+Old
+- [[Patterns]]
+  - [[Root Operations]]
+    - [[Backup]]
+      - [[Unrooted Backup]]
+      - [[Rooted Backup]]
+  - [[Super User]]
