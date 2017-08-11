@@ -40,7 +40,9 @@ Operations
     OKAY [  2.915s]
     finished. total time: 5.048s
     ```
-
+3. Download flashable zip of super su from https://download.chainfire.eu/1115/SuperSU/SR2-SuperSU-v2.82-SR2-20170808115921.zip
+4. Push the zip to device into the internal sdcard
+   ```d:\work\devices\adb-portable> adb push SR2-SuperSU-v2.82-SR2-20170808115921.zip /sdcard```
 
 # Resources
 - official
