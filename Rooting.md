@@ -2,18 +2,23 @@ Alternative name: Jailbreaking
 
 # Procedure
 1. With a new android phone
-2. Choose your app between [[KingoRoot]] and [[KingRoot]]. Both have a windows version and an android apk version.
-3. You can try first the android version: download it on your phone or copy it to an sdcard that you will plug in the phone.
-3.1 [optional] Download and install the windows one.
-4. Configure your phone to allow running **unknown and untrusted** apps. Settings:
-   - Enable Unknown Sources: `Settings>Security` - Allow installation of non-Market applications.
-   - Enable Developer Options (if not Developer Options)
-     - Android-4.3: `Settings>About device>Build number (Press 3-10 times)`
-   - Enable USB debugging: `Settings>Developer Options>USB debugging` - Debug mode when USB is connected (if root from external OS: windows/osx/linux).
-5. Add WiFi ([[KingRoot]] require network connectivity)
-5. Run kingroot or kingoroot app on your phone or windows.
-6. Rooted!!!!
-7. Change the [[Su Manager]] to [[SuperSu]]. KingoRoot has [[SuperUser]].
+2. Try rooting via any of [[One Click Rooting Android App]]: 
+   - Enable Unknown Sources: `Settings>Security` - Allow installation of non-Market applications. If you forget this step the device will ask you.
+   - Add WiFi ([[KingRoot]] require network connectivity)
+   - Download the apk on your phone or copy it to an sdcard that you will plug in the phone.
+     - Try first [[KingoRoot]] as it installs only necessary stuff. Try several times as it has multiple ways to try to root and one click exercises only one by one (they say this).
+     - Try second [[KingRoot]]. Several times.
+3. Try rooting via an external os(windows) app.
+   - Configure your phone to allow running **unknown and untrusted** apps. Settings:
+     - Enable Developer Options (if not Developer Options)
+       - Android-4.3: `Settings>About device>Build number (Press 3-10 times)`
+   - Enable USB debugging: `Settings>Developer Options>USB debugging` - Debug mode when USB is connected (if root from    
+   - Download and install them one by one till you succeed.
+     - Try first [[KingoRoot]] windows app.
+     - Try second [[KingRoot]] windows app.
+external OS: windows/osx/linux).
+4. Rooted!!!!
+5. Change the [[Su Manager]] to [[SuperSu]]. KingoRoot has [[SuperUser]].
 
 ### Notes 
 - Simplest apps both as an apk or windows app.
