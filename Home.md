@@ -13,6 +13,8 @@ The most important resources about android are:
 
 - [[Rooted|rooting]] devices
   - development
+  - security
+    - https://adaway.org/
 - [[UnRooted|rooting]] devices
   - android-adb-totalcmd-plugin-8.0 - https://totalcmd.net/plugring/android_adb.html
     - works via [[adb]] so you should enable usb debugging first
