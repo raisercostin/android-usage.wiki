@@ -6,7 +6,7 @@ The most important resources about android are:
 - https://forum.xda-developers.com - search by your device id and you're good to go.
 - http://forensicswiki.org
 - Marketplaces
-  - https://f-droid.org/
+  - https://f-droid.org/ - F-Droid is an installable catalogue of FOSS (Free and Open Source Software) applications for the Android platform. The client makes it easy to browse, install, and keep track of updates on your device.
 
 
 # Usefull apps
