@@ -8,8 +8,8 @@ The most important resources about android are:
 
 # Usefull apps
 
-- [[Rooted]] devices
+- [[Rooted|rooting]] devices
   - development
-- [[UnRooted]] devices
+- [[UnRooted|rooting]] devices
     - android-adb-totalcmd-plugin-8.0 - https://totalcmd.net/plugring/android_adb.html
     - http://blog.twimager.com/2012/08/droid-explorer-0887-backup-feature.html
