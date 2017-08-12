@@ -5,3 +5,11 @@ The most important resources about android are:
   - [acronyms](https://forum.xda-developers.com/wiki/Acronyms)
 - https://forum.xda-developers.com - search by your device id and you're good to go.
 - http://forensicswiki.org
+
+# Usefull apps
+
+- [[Rooted]] devices
+  - development
+- [[UnRooted]] devices
+    - android-adb-totalcmd-plugin-8.0 - https://totalcmd.net/plugring/android_adb.html
+    - http://blog.twimager.com/2012/08/droid-explorer-0887-backup-feature.html
