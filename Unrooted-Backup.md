@@ -15,6 +15,7 @@ You can execute via adb:
 ## Adb Backup
 You can execute via adb:
   `adb backup -f FullBackup.ab -apk -all`
+
 ## Helium Backup
 - https://github.com/koush/support-wiki/wiki/Android-ADB-Drivers
 - https://github.com/koush/support-wiki/wiki/Helium-Desktop-Installer-and-Android-App
@@ -24,10 +25,15 @@ Looks like it falls back to Adb Backup but might store more data
 
 # Explore backup .ab or .abex file
 You can explore the `.ab` file with
+
 ## android-backup-extractor
 - https://github.com/nelenkov/android-backup-extractor
+
 ## Droid Explorer
+Saves the adb as adbx with an extension.
 - [Droid Explorer](https://github.com/camalot/droidexplorer) - old [Droid Explorer-0.9.0.4](http://de.codeplex.com/downloads/get/1487567)
+- The last version [0.9.0.4] crashes when asked to restore adbx.
+
 ## One liner
   `( printf "\x1f\x8b\x08\x00\x00\x00\x00\x00" ; tail -c +25 FullBackup.ab ) |  tar xfvz -`
 Unfortunately the tar archive is not always in proper state. Maybe the tail affects the content?
