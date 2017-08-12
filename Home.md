@@ -5,6 +5,9 @@ The most important resources about android are:
   - [acronyms](https://forum.xda-developers.com/wiki/Acronyms)
 - https://forum.xda-developers.com - search by your device id and you're good to go.
 - http://forensicswiki.org
+- Marketplaces
+  - https://f-droid.org/
+
 
 # Usefull apps
 
