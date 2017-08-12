@@ -11,5 +11,6 @@ The most important resources about android are:
 - [[Rooted|rooting]] devices
   - development
 - [[UnRooted|rooting]] devices
-    - android-adb-totalcmd-plugin-8.0 - https://totalcmd.net/plugring/android_adb.html
-    - http://blog.twimager.com/2012/08/droid-explorer-0887-backup-feature.html
+  - android-adb-totalcmd-plugin-8.0 - https://totalcmd.net/plugring/android_adb.html
+    - works via [[adb]] so you should enable usb debugging first
+  - http://blog.twimager.com/2012/08/droid-explorer-0887-backup-feature.html
