@@ -1,3 +1,24 @@
+# Context
+Normally the application should manage their own backup. From android 6-7 the apps have a way to do this. Still you don't control too much the process:
+- if you uninstall an app the data is kept and can be reused one year later?
+- if you want to revert data to the 3 months ago content can you?
+- when the backing up is done? how many times per day?
+
+So you will need your own solution on this.
+
+# What worked for me
+1. Backup with [[Titanium Backup]] after you [[rooted|rooting]] your device.
+   - configure it to keep more than one version
+   - configure it to do this [[daily|daily backup]]
+   - configure backup location on a:
+     - external card - anyone can access the card from computer.
+     - internal card - somebody should know how to break a phone that is locked with pin: a little harder.
+2. Backup transfer with [[FolderSync]] via cloud storage
+   - configure FolderSync to backup the content of the titanium backup folder in the cloud: dropbox or google drive.
+   - configure it to do this [[daily|daily backup]]
+3. Configure a cloud client (dropbox, google drive) to sync all your stuff on your storage. I use [[synology]] and [[cloud sync]]
+
+# Analysis
 Backing up means to backup several things:
 - Installed Applications
   - System
