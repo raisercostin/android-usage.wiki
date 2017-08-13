@@ -1,8 +1,10 @@
 # Context
-Normally the application should manage their own backup. From android 6-7 the apps have a way to do this. Still you don't control too much the process:
-- if you uninstall an app the data is kept and can be reused one year later?
-- if you want to revert data to the 3 months ago content can you?
-- when the backing up is done? how many times per day?
+Normally the application should manage their own backup.
+  - Before android-6 you where on your own.
+  - From android-6 the apps have a way to do this but you don't control too much the process:
+    - if you uninstall an app the data is kept and can be reused one year later?
+    - if you want to revert data to the 3 months ago content can you?
+    - when the backing up is done? how many times per day?
 
 So you will need your own solution on this.
 
