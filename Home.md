@@ -1,5 +1,5 @@
 This wiki should help on your relation with your android.  
-It Contains details on how to [[backup]], [[root|rooting]], etc.
+It contains details on how to [[backup]], [[root|rooting]], etc.
 
 # Usefull apps
 
